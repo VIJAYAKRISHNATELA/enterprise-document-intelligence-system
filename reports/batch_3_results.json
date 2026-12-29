@@ -1,0 +1,107 @@
+[
+    {
+        "question": "What is Generative AI?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.770935994014832,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is a neural network?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.7721319202372401,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.99999999995,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is reinforcement learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.7930289040707835,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is a Support Vector Machine (SVM)?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.9528920730913942,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is decision tree learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 1.0000000000000002,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    }
+]

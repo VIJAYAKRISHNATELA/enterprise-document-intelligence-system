@@ -1,0 +1,303 @@
+{
+    "total_questions_analyzed": 15,
+    "best_questions": [
+        {
+            "question": "What is decision tree learning?",
+            "average_score": 1.0,
+            "weakest_metric": "Context Precision",
+            "weakest_score": 0.9999999999,
+            "strongest_metric": "Answer Relevancy",
+            "strongest_score": 1.0000000000000002,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 1.0000000000000002,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is a Support Vector Machine (SVM)?",
+            "average_score": 0.9882,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.9528920730913942,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.9528920730913942,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is supervised learning?",
+            "average_score": 0.9871,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.9483686836849362,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.9483686836849362,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        }
+    ],
+    "weakest_questions": [
+        {
+            "question": "What is artificial intelligence?",
+            "average_score": 0.1875,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.0,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 0.75,
+            "metric_scores": {
+                "Faithfulness": 0.75,
+                "Answer Relevancy": 0.0,
+                "Context Precision": 0.0,
+                "Context Recall": 0.0
+            }
+        },
+        {
+            "question": "What is deep learning?",
+            "average_score": 0.25,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.0,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.0,
+                "Context Precision": 0.0,
+                "Context Recall": 0.0
+            }
+        },
+        {
+            "question": "What is Natural Language Processing (NLP)?",
+            "average_score": 0.9094,
+            "weakest_metric": "Faithfulness",
+            "weakest_score": 0.75,
+            "strongest_metric": "Context Recall",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 0.75,
+                "Answer Relevancy": 0.8874457151584686,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        }
+    ],
+    "all_question_results": [
+        {
+            "question": "What is artificial intelligence?",
+            "average_score": 0.1875,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.0,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 0.75,
+            "metric_scores": {
+                "Faithfulness": 0.75,
+                "Answer Relevancy": 0.0,
+                "Context Precision": 0.0,
+                "Context Recall": 0.0
+            }
+        },
+        {
+            "question": "What is deep learning?",
+            "average_score": 0.25,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.0,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.0,
+                "Context Precision": 0.0,
+                "Context Recall": 0.0
+            }
+        },
+        {
+            "question": "What is Natural Language Processing (NLP)?",
+            "average_score": 0.9094,
+            "weakest_metric": "Faithfulness",
+            "weakest_score": 0.75,
+            "strongest_metric": "Context Recall",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 0.75,
+                "Answer Relevancy": 0.8874457151584686,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is unsupervised learning?",
+            "average_score": 0.9095,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.804502023424953,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.804502023424953,
+                "Context Precision": 0.8333333332916666,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is machine learning?",
+            "average_score": 0.9337,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.734644775149596,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.734644775149596,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is an artificial neural network?",
+            "average_score": 0.937,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.7479325816266553,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.7479325816266553,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is computer vision?",
+            "average_score": 0.9395,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.757947124018421,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.757947124018421,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is Generative AI?",
+            "average_score": 0.9427,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.770935994014832,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.770935994014832,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is a neural network?",
+            "average_score": 0.943,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.7721319202372401,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.7721319202372401,
+                "Context Precision": 0.99999999995,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is reinforcement learning?",
+            "average_score": 0.9483,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.7930289040707835,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.7930289040707835,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is a Large Language Model (LLM)?",
+            "average_score": 0.9581,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.8322725953992999,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.8322725953992999,
+                "Context Precision": 0.99999999995,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is a Transformer architecture in deep learning?",
+            "average_score": 0.963,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.8520993071068962,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.8520993071068962,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is supervised learning?",
+            "average_score": 0.9871,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.9483686836849362,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.9483686836849362,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is a Support Vector Machine (SVM)?",
+            "average_score": 0.9882,
+            "weakest_metric": "Answer Relevancy",
+            "weakest_score": 0.9528920730913942,
+            "strongest_metric": "Faithfulness",
+            "strongest_score": 1.0,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 0.9528920730913942,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        },
+        {
+            "question": "What is decision tree learning?",
+            "average_score": 1.0,
+            "weakest_metric": "Context Precision",
+            "weakest_score": 0.9999999999,
+            "strongest_metric": "Answer Relevancy",
+            "strongest_score": 1.0000000000000002,
+            "metric_scores": {
+                "Faithfulness": 1.0,
+                "Answer Relevancy": 1.0000000000000002,
+                "Context Precision": 0.9999999999,
+                "Context Recall": 1.0
+            }
+        }
+    ]
+}

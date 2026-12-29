@@ -1,0 +1,107 @@
+[
+    {
+        "question": "What is computer vision?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.757947124018421,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is an artificial neural network?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.7479325816266553,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is Natural Language Processing (NLP)?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 0.75,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.8874457151584686,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is a Transformer architecture in deep learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.8520993071068962,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is a Large Language Model (LLM)?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.8322725953992999,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.99999999995,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    }
+]

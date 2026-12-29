@@ -1,0 +1,107 @@
+[
+    {
+        "question": "What is artificial intelligence?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 0.75,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.0,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.0,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 0.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is machine learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.734644775149596,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is supervised learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.9483686836849362,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.9999999999,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is unsupervised learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.804502023424953,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.8333333332916666,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 1.0,
+                "reason": null
+            }
+        }
+    },
+    {
+        "question": "What is deep learning?",
+        "metrics": {
+            "Faithfulness": {
+                "score": 1.0,
+                "reason": null
+            },
+            "Answer Relevancy": {
+                "score": 0.0,
+                "reason": null
+            },
+            "Context Precision": {
+                "score": 0.0,
+                "reason": null
+            },
+            "Context Recall": {
+                "score": 0.0,
+                "reason": null
+            }
+        }
+    }
+]

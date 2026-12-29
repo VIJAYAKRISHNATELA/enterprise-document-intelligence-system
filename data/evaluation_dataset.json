@@ -1,0 +1,83 @@
+
+[
+  {
+    "question": "What is artificial intelligence?",
+    "ground_truth": "Artificial intelligence is the capability of computational systems to perform tasks associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making."
+  },
+  {
+    "question": "What is machine learning?",
+    "ground_truth": "Machine learning is a field of artificial intelligence in which computer systems use statistical algorithms to learn patterns from data and generalize to unseen data, allowing them to perform tasks without explicit programming."
+  },
+  {
+    "question": "What is supervised learning?",
+    "ground_truth": "Supervised learning is a type of machine learning in which an algorithm learns to map inputs to outputs using labeled training data containing example input-output pairs. Its goal is to predict outputs for new, unseen data."
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "ground_truth": "Unsupervised learning is a machine learning approach in which algorithms identify patterns and structures in unlabeled data without being provided with predefined output labels."
+  },
+  {
+    "question": "What is deep learning?",
+    "ground_truth": "Deep learning is a subfield of machine learning that uses multilayered artificial neural networks to learn representations from data and perform tasks such as classification and regression."
+  },
+  {
+    "question": "What is computer vision?",
+    "ground_truth": "Computer vision is a field of study that develops methods for acquiring, processing, analyzing, and understanding digital images and videos. Its goal is to extract meaningful information from visual data, such as recognizing objects, detecting events, tracking movement, and reconstructing 3D scenes."
+  },
+  {
+    "question": "What is an artificial neural network?",
+    "ground_truth": "An artificial neural network is a computational model inspired by the structure and functioning of biological neural networks. It consists of interconnected artificial neurons organized into layers. Each neuron processes incoming signals using weights and an activation function, allowing the network to learn patterns from data during training."
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "ground_truth": "Natural Language Processing (NLP) is a field of computer science and computational linguistics that focuses on enabling computers to process and understand natural language information. Major NLP tasks include speech recognition, text classification, natural language understanding, and natural language generation."
+  },
+  {
+    "question": "What is a Transformer architecture in deep learning?",
+    "ground_truth": "A Transformer is a deep learning architecture based on the multi-head attention mechanism. It processes input data as sequences of tokens, converts them into numerical representations called embeddings, and uses attention mechanisms to understand relationships between tokens. Unlike recurrent neural networks, Transformers can process sequence positions in parallel during training."
+  },
+  {
+    "question": "What is a Large Language Model (LLM)?",
+    "ground_truth": "A Large Language Model (LLM) is a machine learning model, typically based on a neural network, trained on a vast amount of text data for natural language processing tasks. It can generate, summarize, translate, and analyze text. Most modern LLMs are based on the Transformer architecture."
+  },
+  {
+    "question": "What is Generative AI?",
+    "ground_truth": "Generative Artificial Intelligence is a subfield of artificial intelligence that uses generative models to create new content, such as text, images, videos, audio, and computer code. These models learn patterns and structures from training data and generate new content in response to input, often in the form of natural language prompts."
+  },
+  {
+    "question": "What is a neural network?",
+    "ground_truth": "A neural network is a group of interconnected units called neurons that send signals to one another. Neurons can be biological cells or mathematical models. Although individual neurons are simple, a network of many neurons can perform complex tasks."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "ground_truth": "Reinforcement learning is a machine learning approach in which an intelligent agent learns to make decisions by interacting with an environment. The agent receives rewards for its actions and learns to choose actions that maximize the total reward. It involves balancing exploration and exploitation."
+  },
+  {
+    "question": "What is a Support Vector Machine (SVM)?",
+    "ground_truth": "A Support Vector Machine (SVM) is a supervised machine learning model used for classification and regression tasks. It is a max-margin model that finds an optimal decision boundary to separate data points. It can also use the kernel trick to perform non-linear classification."
+  },
+  {
+    "question": "What is decision tree learning?",
+    "ground_truth": "Decision tree learning is a supervised machine learning approach that uses a tree-like structure to make predictions from observations. It supports classification and regression tasks. Classification trees predict discrete class labels, while regression trees predict continuous numerical values."
+  },
+  {
+    "question": "What is a Random Forest?",
+    "ground_truth": "Random Forest is an ensemble learning method that creates multiple decision trees during training. For classification, it predicts the class selected by most trees. For regression, it calculates the average of the predictions from the trees. It also helps reduce overfitting compared with individual decision trees."
+  },
+  {
+    "question": "What is the K-Nearest Neighbors (KNN) algorithm?",
+    "ground_truth": "K-Nearest Neighbors (KNN) is a supervised machine learning algorithm that makes predictions using the K closest examples in the training dataset. For classification, it assigns a class based on the labels of the nearest neighbors. For regression, it predicts a numerical value using the values of those neighbors."
+  },
+  {
+    "question": "What is Principal Component Analysis (PCA)?",
+    "ground_truth": "Principal Component Analysis (PCA) is a linear dimensionality reduction technique that transforms data into a new coordinate system. It identifies principal components that capture the largest variation in the data. PCA is commonly used for data visualization, exploratory data analysis, and preprocessing."
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "ground_truth": "Overfitting occurs when a machine learning model learns the training data too closely, including noise and random variations. As a result, it performs very well on training data but poorly on new, unseen data because it fails to generalize effectively."
+  },
+  {
+    "question": "What is Information Retrieval (IR)?",
+    "ground_truth": "Information Retrieval (IR) is the process of identifying and retrieving information or resources relevant to a user's information need. The information need is typically expressed as a search query. IR involves searching documents, their content, and metadata, as well as retrieving information from databases containing text, images, or audio."
+  }
+]
